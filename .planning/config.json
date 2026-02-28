@@ -1,0 +1,9 @@
+{
+  "depth": "standard",
+  "mode": "interactive",
+  "gates": {
+    "confirm_phases": true,
+    "confirm_plans": true,
+    "confirm_research": true
+  }
+}
