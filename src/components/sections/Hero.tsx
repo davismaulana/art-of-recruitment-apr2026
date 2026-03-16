@@ -10,11 +10,14 @@ const Hero: React.FC = () => {
       {/* Main Hero Image */}
       <div className="relative w-full max-w-[1920px] mx-auto">
         <FadeIn duration={1.2}>
-          <img
-            src="/Cover Landing Page.png"
-            alt="How to Recruit A+ Player in Indonesia — Alpha Leaders Community"
-            className="w-full h-auto object-contain md:object-cover"
-          />
+          <picture>
+            <source srcSet="/cover-landing-page.webp" type="image/webp" />
+            <img
+              src="/cover-landing-page.jpg"
+              alt="How to Recruit A+ Player in Indonesia — Alpha Leaders Community"
+              className="w-full h-auto object-contain md:object-cover"
+            />
+          </picture>
         </FadeIn>
 
         {/* Interactive Overlay Button */}
