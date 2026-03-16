@@ -3,6 +3,7 @@ import { Button } from '../ui/Button';
 import { cn } from '../../lib/utils';
 import { ArrowRight, Menu, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'framer-motion';
+import { CTA_URL } from '../../lib/constants';
 
 const Navigation: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -30,7 +31,7 @@ const Navigation: React.FC = () => {
   }, [menuOpen]);
 
   const handleApplyNow = () => {
-    window.open('https://szfunnel.zenova.id/api/wa/52c7314c-e9b8-406e-aa5a-690d5e83afbb/mar', '_blank');
+    window.open(CTA_URL, '_blank');
     setMenuOpen(false);
   };
 
@@ -53,9 +54,9 @@ const Navigation: React.FC = () => {
         </div>
 
         {/* Desktop CTA */}
-        <Button 
-          variant="primary" 
-          size="sm" 
+        <Button
+          variant="primary"
+          size="sm"
           className="hidden md:flex gap-2"
           onClick={handleApplyNow}
         >
@@ -83,9 +84,9 @@ const Navigation: React.FC = () => {
             className="md:hidden overflow-hidden bg-black/90 backdrop-blur-xl border-b border-white/5"
           >
             <div className="container mx-auto px-4 py-6">
-              <Button 
-                variant="primary" 
-                size="default" 
+              <Button
+                variant="primary"
+                size="default"
                 className="w-full flex gap-2 justify-center"
                 onClick={handleApplyNow}
               >

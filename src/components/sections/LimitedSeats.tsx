@@ -10,7 +10,7 @@ const LimitedSeats: React.FC = () => {
   return (
     <section className="py-24 bg-black md:min-h-screen md:flex md:flex-col md:justify-center">
       <div className="container mx-auto px-4 md:px-6">
-        
+
         <div className="flex flex-col items-center max-w-4xl mx-auto">
           <FadeIn direction="down">
             <Badge variant="warning" className="mb-6 animate-pulse">
@@ -21,7 +21,7 @@ const LimitedSeats: React.FC = () => {
 
           <FadeIn direction="up" delay={0.2}>
             <h2 className="text-3xl md:text-5xl font-bold text-white mb-12 text-center">
-              Seats Sangat Terbatas
+              Jangan Tunggu Sampai Terlambat
             </h2>
           </FadeIn>
 
@@ -30,19 +30,19 @@ const LimitedSeats: React.FC = () => {
             <motion.div variants={{ hidden: { opacity: 0, scale: 0.9 }, visible: { opacity: 1, scale: 1 } }}>
               <Card className="p-6 border-red-900/40 bg-red-900/10 flex flex-col items-center text-center h-full">
                 <AlertTriangle className="w-8 h-8 text-red-500 mb-4" />
-                <p className="text-red-200 font-medium">Seat terbatas</p>
+                <p className="text-red-200 font-medium text-sm leading-relaxed">Salah rekrut 1 orang "Toxic" bisa menghancurkan kultur tim yang sudah Anda bangun bertahun-tahun</p>
               </Card>
             </motion.div>
             <motion.div variants={{ hidden: { opacity: 0, scale: 0.9 }, visible: { opacity: 1, scale: 1 } }}>
               <Card className="p-6 border-red-900/40 bg-red-900/10 flex flex-col items-center text-center h-full">
                 <AlertTriangle className="w-8 h-8 text-red-500 mb-4" />
-                <p className="text-red-200 font-medium">Diskusi dikurasi</p>
+                <p className="text-red-200 font-medium text-sm leading-relaxed">Tim yang kompetensinya rendah akan menggerus profit Anda perlahan — tanpa Anda sadari</p>
               </Card>
             </motion.div>
             <motion.div variants={{ hidden: { opacity: 0, scale: 0.9 }, visible: { opacity: 1, scale: 1 } }}>
               <Card className="p-6 border-red-900/40 bg-red-900/10 flex flex-col items-center text-center h-full">
                 <AlertTriangle className="w-8 h-8 text-red-500 mb-4" />
-                <p className="text-red-200 font-medium">Hanya untuk owner serius</p>
+                <p className="text-red-200 font-medium text-sm leading-relaxed">Jika sistem rekrutmen Anda rapuh, bisnis runtuh dari dalam</p>
               </Card>
             </motion.div>
           </StaggerContainer>
@@ -51,15 +51,15 @@ const LimitedSeats: React.FC = () => {
           <FadeIn direction="up" delay={0.4} className="w-full">
             <div className="w-full border border-gold-600/30 rounded-2xl p-8 md:p-12 bg-gradient-to-b from-zinc-900 to-black relative overflow-hidden">
                <div className="absolute top-0 right-0 w-64 h-64 bg-gold-600/10 rounded-full blur-[80px]" />
-               
-               <h3 className="text-2xl font-bold text-white mb-8 relative z-10 text-center md:text-left">Jika Anda:</h3>
-               
+
+               <h3 className="text-2xl font-bold text-white mb-8 relative z-10 text-center md:text-left">Sesi ini untuk Anda jika:</h3>
+
                <div className="grid grid-cols-1 md:grid-cols-2 gap-y-4 gap-x-12 relative z-10 mb-8">
                  {[
-                   "Sedang scale agresif dan butuh sistem yang solid",
-                   "Tidak ingin chaos merusak apa yang sudah dibangun",
-                   "Ingin kontrol tetap kuat meski tidak hadir langsung",
-                   "Peduli pada konsistensi dan profitabilitas lintas cabang"
+                   "Ingin mulai delegasi tapi takut hasilnya berantakan",
+                   "Sedang atau akan rekrut besar-besaran",
+                   "Merasa kontrol bisnis mulai melemah karena SDM yang salah",
+                   "Capek menghadapi drama internal yang tidak selesai-selesai"
                  ].map((item, idx) => (
                    <div key={idx} className="flex items-start">
                      <div className="w-6 h-6 rounded-full bg-gold-500/20 text-gold-500 flex items-center justify-center mr-3 flex-shrink-0 mt-0.5">

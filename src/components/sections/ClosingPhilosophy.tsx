@@ -5,24 +5,25 @@ import { ArrowRight, AlertTriangle, Check } from 'lucide-react';
 import { FadeIn } from '../animations/FadeIn';
 import { StaggerContainer } from '../animations/StaggerContainer';
 import { motion } from 'framer-motion';
+import { CTA_URL } from '../../lib/constants';
 
 const ClosingPhilosophy: React.FC = () => {
   const warnings = [
-    "Ekspansi yang salah bisa menggerus profit bertahun-tahun",
-    "Multi-cabang tanpa kontrol bisa jadi risiko sistemik",
-    "Fase scale adalah fase paling rawan"
+    "Salah rekrut = buang waktu, uang, dan energi",
+    "Tim yang salah akan memperlambat pertumbuhan bisnis Anda",
+    "Owner yang kelelahan bukan karena bisnisnya besar — tapi karena timnya salah"
   ];
 
   const desires = [
-    "Ekspansi yang terkendali dan terstruktur",
-    "Sistem yang berjalan tanpa bergantung pada Anda",
-    "Cabang bertambah, chaos tidak ikut bertambah"
+    "Tim yang mandiri dan bisa diandalkan",
+    "Sistem rekrutmen yang terstruktur dan terukur",
+    "Bebas dari drama internal dan operasional harian"
   ];
 
   return (
     <section className="py-24 bg-black md:min-h-screen md:flex md:flex-col md:justify-center">
       <div className="container mx-auto px-4 md:px-6 text-center">
-        
+
         {/* Warning Lines */}
         <StaggerContainer className="max-w-2xl mx-auto mb-16 space-y-4">
           {warnings.map((w, idx) => (
@@ -41,11 +42,11 @@ const ClosingPhilosophy: React.FC = () => {
         <div className="max-w-4xl mx-auto mb-16">
           <FadeIn direction="up" delay={0.2}>
             <h2 className="text-2xl md:text-4xl font-bold text-gray-500 mb-8">
-              Bisnis besar tidak runtuh karena kurang cabang.
+              Bisnis besar tidak runtuh karena kurang modal atau kurang produk.
             </h2>
             <h3 className="text-4xl md:text-6xl font-bold text-white leading-tight">
-              Bisnis besar runtuh karena <br />
-              <span className="text-gold-500">kehilangan kontrol saat bertumbuh.</span>
+              Bisnis besar runtuh karena owner-nya<br />
+              <span className="text-gold-500">kelelahan mengurus orang-orang yang salah.</span>
             </h3>
           </FadeIn>
         </div>
@@ -69,11 +70,11 @@ const ClosingPhilosophy: React.FC = () => {
         </StaggerContainer>
 
         <FadeIn direction="up" delay={0.6}>
-          <Button 
-            variant="primary" 
-            size="lg" 
+          <Button
+            variant="primary"
+            size="lg"
             className="px-10 py-6 text-lg"
-            onClick={() => window.open('https://szfunnel.zenova.id/api/wa/52c7314c-e9b8-406e-aa5a-690d5e83afbb/mar', '_blank')}
+            onClick={() => window.open(CTA_URL, '_blank')}
           >
             Apply for Community Invitation <ArrowRight className="ml-2 w-5 h-5" />
           </Button>

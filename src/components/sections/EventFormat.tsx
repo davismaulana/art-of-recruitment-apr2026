@@ -5,34 +5,35 @@ import { Check, MicOff, Users, Lock, ArrowRight, Calendar, Clock, Video } from '
 import { FadeIn } from '../animations/FadeIn';
 import { StaggerContainer } from '../animations/StaggerContainer';
 import { motion } from 'framer-motion';
+import { CTA_URL } from '../../lib/constants';
 
 const EventFormat: React.FC = () => {
   const cards = [
-    { 
+    {
       icon: <Users className="w-8 h-8 text-gold-400" />,
-      title: "Diskusi strategis", 
-      desc: "Bukan kelas massal. Forum diskusi untuk owner serius." 
+      title: "Diskusi strategis",
+      desc: "Bukan kelas massal. Forum diskusi untuk owner serius."
     },
-    { 
+    {
       icon: <Lock className="w-8 h-8 text-gold-400" />,
-      title: "Limited seats", 
-      desc: "Jumlah peserta dibatasi untuk menjamin kualitas interaksi." 
+      title: "Curated audience",
+      desc: "Hanya owner bisnis yang lolos seleksi dan relevan."
     },
-    { 
+    {
       icon: <MicOff className="w-8 h-8 text-gold-400" />,
-      title: "No recording", 
-      desc: "Apa yang dibicarakan di ruangan ini, tetap di ruangan ini." 
+      title: "No recording",
+      desc: "Apa yang dibicarakan di sesi ini, tetap di sesi ini."
     },
-    { 
+    {
       icon: <Check className="w-8 h-8 text-gold-400" />,
-      title: "Curated Audience", 
-      desc: "Hanya owner bisnis level atas yang relevan & terpilih." 
+      title: "By invitation only",
+      desc: "Free tapi dikurasi — bukan webinar terbuka untuk umum."
     }
   ];
 
   return (
     <section className="py-32 bg-zinc-950 relative overflow-hidden md:min-h-screen md:flex md:flex-col md:justify-center">
-      
+
       {/* Background Elements */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
         <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] bg-gold-900/5 rounded-full blur-[100px]" />
@@ -40,7 +41,7 @@ const EventFormat: React.FC = () => {
       </div>
 
       <div className="container mx-auto px-4 md:px-6 relative z-10">
-        
+
         <div className="text-center mb-12">
           <FadeIn direction="up">
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 tracking-tight">
@@ -60,7 +61,7 @@ const EventFormat: React.FC = () => {
                 </div>
                 <div className="flex flex-col items-center">
                   <Calendar className="w-8 h-8 text-gold-400 mb-3" />
-                  <p className="text-gold-200 font-medium text-lg">Kamis, 12 Maret 2026</p>
+                  <p className="text-gold-200 font-medium text-lg">Kamis, 23 April 2026</p>
                 </div>
                 <div className="flex flex-col items-center">
                   <Clock className="w-8 h-8 text-gold-400 mb-3" />
@@ -68,7 +69,7 @@ const EventFormat: React.FC = () => {
                 </div>
               </div>
               <div className="text-center mt-6 pt-6 border-t border-gold-500/20">
-                <p className="text-white font-bold text-xl">FREE – By Invitation Only</p>
+                <p className="text-white font-bold text-lg md:text-xl">EXCLUSIVE COMMUNITY SHARING · BY INVITATION ONLY · FREE CURATED</p>
               </div>
             </div>
           </div>
@@ -94,31 +95,31 @@ const EventFormat: React.FC = () => {
              ))}
           </StaggerContainer>
 
-          {/* Process Section - Revised for cleaner look */}
+          {/* Process Section */}
           <FadeIn direction="up" delay={0.4}>
              <div className="relative rounded-3xl overflow-hidden border border-zinc-800 bg-zinc-900/30 backdrop-blur-md">
                 <div className="absolute inset-0 bg-gradient-to-r from-zinc-900/80 to-transparent z-0" />
-                
+
                 <div className="grid grid-cols-1 md:grid-cols-5 gap-0 relative z-10">
                   <div className="col-span-2 p-10 md:p-12 flex flex-col justify-center border-r border-zinc-800/50">
-                    <h3 className="text-3xl font-bold text-white mb-4">Proses Undangan</h3>
+                    <h3 className="text-3xl font-bold text-white mb-4">Proses Kurasi</h3>
                     <p className="text-zinc-400 mb-8">
                       Kami menjaga kualitas forum dengan proses seleksi yang ketat namun transparan.
                     </p>
-                    <Button 
-                      variant="outline" 
+                    <Button
+                      variant="outline"
                       className="w-fit border-gold-600 text-gold-400 hover:bg-gold-600 hover:text-white"
-                      onClick={() => window.open('https://szfunnel.zenova.id/api/wa/52c7314c-e9b8-406e-aa5a-690d5e83afbb/mar', '_blank')}
+                      onClick={() => window.open(CTA_URL, '_blank')}
                     >
                       Apply Now <ArrowRight className="ml-2 w-4 h-4" />
                     </Button>
                   </div>
-                  
+
                   <div className="col-span-3 p-10 md:p-12 grid grid-cols-1 gap-8">
                      {[
-                       { step: "01", text: "Mengisi Owner Profile", sub: "Lengkapi data singkat tentang stage bisnis Anda saat ini." },
-                       { step: "02", text: "Internal Assessment", sub: "Tim kami akan memvalidasi kecocokan dengan kriteria member." },
-                       { step: "03", text: "Undangan Dikirim", sub: "Jika sesuai, Anda akan menerima link RSVP eksklusif. Tidak semua pendaftar akan diundang." }
+                       { step: "01", text: "Mengisi Owner Profile", sub: "Lengkapi data singkat tentang bisnis dan tantangan tim Anda saat ini." },
+                       { step: "02", text: "Internal Assessment", sub: "Tim kami akan memvalidasi kecocokan dengan kriteria peserta." },
+                       { step: "03", text: "Invitation Dikirim", sub: "Jika sesuai, Anda akan menerima link Zoom eksklusif. Tidak semua pendaftar akan diundang." }
                      ].map((s, i) => (
                        <div key={i} className="flex items-start">
                          <span className="text-4xl font-bold text-zinc-700 mr-6 leading-none select-none">{s.step}</span>

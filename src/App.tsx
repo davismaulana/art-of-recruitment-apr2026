@@ -5,7 +5,6 @@ import { Hero } from './components/sections/Hero';
 import { ProblemStatement } from './components/sections/ProblemStatement';
 import { WhyThisHappens } from './components/sections/WhyThisHappens';
 import { ShiftMindset } from './components/sections/ShiftMindset';
-import { B2BvsB2C } from './components/sections/B2BvsB2C';
 import { TargetAudience } from './components/sections/TargetAudience';
 import { WhatYoullLearn } from './components/sections/WhatYoullLearn';
 import { Speakers } from './components/sections/Speakers';
@@ -24,7 +23,6 @@ const App: React.FC = () => {
       <ProblemStatement />
       <WhyThisHappens />
       <ShiftMindset />
-      <B2BvsB2C />
       <TargetAudience />
       <WhatYoullLearn />
       <Speakers />
