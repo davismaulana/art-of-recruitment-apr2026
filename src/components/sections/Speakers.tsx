@@ -77,16 +77,11 @@ const Speakers: React.FC = () => {
               </Badge>
 
               <div className="flex flex-col items-center text-center mb-6 sm:mb-8">
-                {/* Placeholder photo */}
                 <div className="relative mb-5 sm:mb-6">
                   <div className="absolute inset-0 w-32 h-32 sm:w-36 sm:h-36 rounded-full bg-gradient-to-br from-gold-500/20 via-gold-600/10 to-transparent blur-xl opacity-50" />
                   <div className="relative w-32 h-32 sm:w-36 sm:h-36 rounded-full p-1 bg-gradient-to-br from-gold-400/40 via-gold-500/30 to-gold-600/20">
-                    <div className="w-full h-full rounded-full overflow-hidden bg-zinc-900 ring-1 ring-white/5 flex items-center justify-center">
-                      <div className="text-center">
-                        <div className="w-16 h-16 sm:w-20 sm:h-20 mx-auto rounded-full bg-gradient-to-br from-gold-500/20 to-gold-600/10 flex items-center justify-center">
-                          <span className="text-2xl sm:text-3xl font-bold text-gold-500/40">MH</span>
-                        </div>
-                      </div>
+                    <div className="w-full h-full rounded-full overflow-hidden bg-zinc-900 ring-1 ring-white/5">
+                      <img src="/malvin.jpg" alt="Malvin Haryanto" className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out" loading="lazy" />
                     </div>
                   </div>
                 </div>
