@@ -36,7 +36,8 @@ const Speakers: React.FC = () => {
                       <img
                         src="/coach-ferly.png"
                         alt="Coach Ferly F. Raya"
-                        className="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-700 ease-out"
+                        className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
+                        style={{ objectPosition: '50% 15%' }}
                         loading="lazy"
                       />
                     </div>
@@ -81,7 +82,7 @@ const Speakers: React.FC = () => {
                   <div className="absolute inset-0 w-32 h-32 sm:w-36 sm:h-36 rounded-full bg-gradient-to-br from-gold-500/20 via-gold-600/10 to-transparent blur-xl opacity-50" />
                   <div className="relative w-32 h-32 sm:w-36 sm:h-36 rounded-full p-1 bg-gradient-to-br from-gold-400/40 via-gold-500/30 to-gold-600/20">
                     <div className="w-full h-full rounded-full overflow-hidden bg-zinc-900 ring-1 ring-white/5">
-                      <img src="/malvin.jpg" alt="Malvin Haryanto" className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out" style={{ objectPosition: '50% 15%', transform: 'scale(1.2)' }} loading="lazy" />
+                      <img src="/malvin.jpg" alt="Malvin Haryanto" className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out" style={{ objectPosition: '50% 20%', transform: 'scale(1.3)' }} loading="lazy" />
                     </div>
                   </div>
                 </div>
